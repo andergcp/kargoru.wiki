@@ -21,6 +21,6 @@ Research about technologies required
 * NgRx and store managers
 * Nx
 * Angular Material
-* CI/CD Tools (Github actions)
+* [CI/CD Tools (Github actions)](https://github.com/andergcp/kargoru/wiki/CICD-Github-actions)
 * Cypress
 * Jest
