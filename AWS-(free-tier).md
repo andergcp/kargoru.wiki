@@ -1,6 +1,9 @@
 | Tool           | AWS (free tier)                                                                                                                                                                                                     |
 | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| What is this tool useful for? (Regarding the project)                  |                                                                                                                                                                                                |
-| Documentation             |  |
+| What is this tool useful for? (Regarding the project)                  | I can use it to deploy the application and for DB engine. I can use Amazon DocumentDB that is compatible with MongoDb. Also I can use a EC2 machine to deploy the app. Also can use S3 to store the deployment artifacts                                                                                                                                                                                                 |
+| Documentation             | https://aws.amazon.com/es/documentdb/free-trial/ |
+|             | https://docs.aws.amazon.com/documentdb/latest/developerguide/how-it-works.html |
+|             | https://docs.aws.amazon.com/documentdb/latest/developerguide/how-it-works.html |
+|             | https://aws.amazon.com/blogs/devops/integrating-with-github-actions-ci-cd-pipeline-to-deploy-a-web-app-to-amazon-ec2/ (To deploy in AWS and use github action as CICD tool) |
 | Important steps followed |  |                                                                                                                                                                 
 | Useful resources |  |  
