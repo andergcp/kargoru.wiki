@@ -3,7 +3,7 @@ Home
 * [Similar solutions](https://github.com/andergcp/kargoru/wiki/Similar-solutions)
 
 ***
-
+User Stories
 * [User Stories](https://github.com/andergcp/kargoru/wiki/User-Stories)
   *  [US01-Solicitar cotización](https://github.com/andergcp/kargoru/wiki/US01)
   *  [US02-Ver el listado de cotizaciones enviadas](https://github.com/andergcp/kargoru/wiki/US02)
@@ -13,3 +13,5 @@ Home
   *  [US06-Ver listado de solicitudes de cotización](https://github.com/andergcp/kargoru/wiki/US06)
   *  [US07-Responder solicitud de cotización](https://github.com/andergcp/kargoru/wiki/US07)
   *  [US08-Responder solicitud de cotización con más de una opción](https://github.com/andergcp/kargoru/wiki/US08)
+***
+Research about technologies required
