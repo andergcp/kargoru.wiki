@@ -20,7 +20,7 @@ Research about technologies required
 * [MongoDB](https://github.com/andergcp/kargoru/wiki/MongoDB)
 * [NgRx and store managers](https://github.com/andergcp/kargoru/wiki/NgRx)
 * [Nx](https://github.com/andergcp/kargoru/wiki/Nx)
-* Angular Material
+* [Angular Material](https://github.com/andergcp/kargoru/wiki/Angular-Material)
 * [CI/CD Tools (Github actions)](https://github.com/andergcp/kargoru/wiki/CICD-Github-actions)
 * Cypress
 * Jest
