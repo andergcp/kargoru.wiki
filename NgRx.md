@@ -1,0 +1,6 @@
+| Tool           | NgRx                                                                                                                                                                                                     |
+| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| What is this tool useful for? (Regarding the project)                  |      Reactive State for Angular - Store manager                                                                                                                                                                                          |
+| Documentation             | https://ngrx.io/guide/store |
+| Important steps followed | Maybe I won't use this, due to few knowledge of the tool and possible complexity. |                                                                                                                                                                 
+| Useful resources |  |  
