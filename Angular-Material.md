@@ -1,0 +1,6 @@
+| Tool           | Angular Material                                                                                                                                                                                                     |
+| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| What is this tool useful for? (Regarding the project)                  | To create components                                                                                                                                                                                               |
+| Documentation             | https://material.angular.io/components/card/overview (cards), https://material.angular.io/guide/getting-started |
+| Important steps followed |  |                                                                                                                                                                 
+| Useful resources |  |  
