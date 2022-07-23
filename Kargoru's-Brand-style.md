@@ -1,5 +1,7 @@
 Primary color: #2d9acf
+
 Bg color: #fafafa
+
 Dark color: #212c45
 
 Font:
