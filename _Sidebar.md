@@ -1,3 +1,3 @@
 Home
 * Home project
-* User Stories
+* [User Stories](https://github.com/andergcp/kargoru/wiki/User-Stories)
