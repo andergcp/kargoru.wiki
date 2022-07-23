@@ -1,6 +1,6 @@
 | Tool           | Angular Material                                                                                                                                                                                                     |
 | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | What is this tool useful for? (Regarding the project)                  | To create components                                                                                                                                                                                               |
-| Documentation             | https://material.angular.io/components/card/overview (cards), https://material.angular.io/guide/getting-started |
+| Documentation             | https://material.angular.io/components/card/overview (cards), https://material.angular.io/guide/getting-started, https://stackoverflow.com/questions/66498407/add-angular-material-to-nx-workspace#:~:text=Install%20the%20angular%20material%20lib,angular%2Fmaterial%3Ang%2Dadd (To add material to the nx project) |
 | Important steps followed |  |                                                                                                                                                                 
 | Useful resources |  |  
