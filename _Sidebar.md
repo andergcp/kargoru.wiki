@@ -17,7 +17,7 @@ User Stories
 Research about technologies required
 * [AWS (free tier)](https://github.com/andergcp/kargoru/wiki/AWS-(free-tier))
 * [NestJs](https://github.com/andergcp/kargoru/wiki/NestJs)
-* MongoDB
+* [MongoDB](https://github.com/andergcp/kargoru/wiki/MongoDB)
 * NgRx and store managers
 * Nx
 * Angular Material
