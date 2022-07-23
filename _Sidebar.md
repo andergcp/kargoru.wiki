@@ -15,3 +15,12 @@ User Stories
   *  [US08-Responder solicitud de cotización con más de una opción](https://github.com/andergcp/kargoru/wiki/US08)
 ***
 Research about technologies required
+* AWS (free tier)
+* NestJs
+* MongoDB
+* NgRx and store managers
+* Nx
+* Angular Material
+* CI/CD Tools (Github actions)
+* Cypress
+* Jest
