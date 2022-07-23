@@ -2,6 +2,6 @@
 | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | What is this tool useful for? (Regarding the project)                  |      I use it as CICD tool                                                                                                                                                                                          |
 | Documentation             |  https://www.freecodecamp.org/news/how-to-setup-a-ci-cd-pipeline-with-github-actions-and-aws/ |
-|             |  https://docs.github.com/en/actions, Additional info for setting CI integration https://github.com/settings/installations/27637996 |
+|             |  https://docs.github.com/en/actions, Additional info for setting CI integration https://github.com/settings/installations/27637996 , Nx Cloud reports in Github PR https://blog.nrwl.io/introducing-run-details-available-now-on-nx-cloud-d2da86361862 |
 | Important steps followed |  |                                                                                                                                                                 
 | Useful resources |  |  
