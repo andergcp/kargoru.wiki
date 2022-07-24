@@ -1,6 +1,6 @@
 | Tool           | MongoDb                                                                                                                                                                                                     |
 | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | What is this tool useful for? (Regarding the project)                  |  No relational Database |
-| Documentation             | https://www.mongodb.com/docs/manual/crud/#std-label-crud, https://docs.nestjs.com/techniques/mongodb (This to import mongoose in the api) |
+| Documentation             | https://www.mongodb.com/docs/manual/crud/#std-label-crud, https://docs.nestjs.com/techniques/mongodb (This to import mongoose in the API), Install MongoDB https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-os-x/ |
 | Important steps followed |  |                                                                                                                                                                 
 | Useful resources |  |  
